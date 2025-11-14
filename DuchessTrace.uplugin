@@ -1,0 +1,23 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "DuchessTrace",
+	"Description": "",
+	"Category": "Other",
+	"CreatedBy": "Duchess",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "DuchessTrace",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}
